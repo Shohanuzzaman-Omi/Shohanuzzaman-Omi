@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="Md-shohanuzzaman-poster.png" alt="Md. Shohanuzzaman — Web Developer & Video Editor" width="640" />
-
 # Md. Shohanuzzaman
 
 ### Reels that stop the scroll. Websites that bring orders.
