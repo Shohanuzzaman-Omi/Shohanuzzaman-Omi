@@ -35,13 +35,14 @@ I help small businesses sell online with **fast websites and short product ads**
 Open a sample and try the full order flow yourself — add to cart, check out, and send the order to WhatsApp:
 
 - 🍯 [Honey shop](https://shohanuzzaman-omi.github.io/portfolio/honey.html) — cart, checkout, COD total, WhatsApp order, search, filters and reviews
+- 🌿 [Zaman Agro organic food](https://shohanuzzaman-omi.github.io/portfolio/zaman-agro.html) — 6 products, weight variants, cart, COD total, WhatsApp order
 - 👕 Clothing shop — category filter, size selector and size chart
 - 📱 Gadget shop — product cards, warranty note, COD order to WhatsApp
 - 🍽️ Restaurant menu — combos, COD / bKash, WhatsApp ordering
 - 🧴 Skincare shop · 🎓 Coaching centre · 🏠 Property listings
 - 🤝 NGO corporate sites (English & বাংলা) · 💻 SaaS dashboard
 
-🎥 **Ad video samples:** 6 Reel ads (honey, clothing, restaurant, skincare, coaching and real estate) — watch them on my [portfolio](https://shohanuzzaman-omi.github.io/portfolio/).
+🎥 **Ad video samples:** 8 Reel ads (organic food, gadget, clothing, finance, skincare, restaurant, honey and coaching) — watch them on my [portfolio](https://shohanuzzaman-omi.github.io/portfolio/).
 
 ### Selected repositories
 
