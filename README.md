@@ -13,6 +13,19 @@
 
 </div>
 
+
+<div align="center">
+
+## 🛒 দোকানের হিসাব এখন মোবাইলেই — Super Shop POS
+
+**বিক্রি, stock, বাকি, লাভ — সব হিসাব এক জায়গায়। খাতা লাগবে না।**
+
+প্রথম ২ মাস মাত্র **৳199/মাস**, তারপর ৳699/মাস · মোবাইল + কম্পিউটার দুটোতেই চলে · বাংলা + English
+
+**[▶️ Live Demo দেখুন](https://shohanuzzaman-omi.github.io/supershop-pos/)** · **[💬 WhatsApp-এ অর্ডার করুন](https://wa.me/8801323579979)**
+
+</div>
+
 <img src="assets/divider.svg" width="100%"/>
 
 ## 👋 Who am I?
