@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset=".55" stop-color="#111a33"/><stop offset="1" stop-color="#1a1033"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c6f24e"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<rect width="1200" height="340" fill="url(#bg)"/>
+<g fill="none" stroke="#ffffff" stroke-opacity=".07"><circle cx="1050" cy="60" r="180"/><circle cx="1050" cy="60" r="120"/><circle cx="90" cy="320" r="140"/></g>
+<g><rect x="860" y="70" width="260" height="170" rx="16" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".18"/>
+<circle cx="890" cy="95" r="6" fill="#ff6b4a"/><circle cx="912" cy="95" r="6" fill="#ffd166"/><circle cx="934" cy="95" r="6" fill="#c6f24e"/>
+<rect x="885" y="120" width="150" height="12" rx="6" fill="url(#acc)"><animate attributeName="width" values="60;150;60" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="885" y="148" width="210" height="10" rx="5" fill="#ffffff" fill-opacity=".35"/>
+<rect x="885" y="170" width="180" height="10" rx="5" fill="#ffffff" fill-opacity=".25"/>
+<rect x="885" y="198" width="96" height="26" rx="13" fill="#c6f24e"/><text x="933" y="216" font-family="Arial" font-size="13" font-weight="bold" fill="#10140a" text-anchor="middle">LIVE DEMO</text></g>
+<text x="70" y="105" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#22d3ee" letter-spacing="4">HELLO, I AM</text>
+<text x="68" y="168" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="900" fill="#ffffff">Shohanuzzaman</text>
+<text x="70" y="212" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="bold" fill="url(#acc)">Web Developer  •  Video Editor</text>
+<text x="70" y="256" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#cbd5e1">I build websites, shop software and scroll-stopping Reel ads</text>
+<text x="70" y="284" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#cbd5e1">for businesses in Bangladesh and beyond.</text>
+<rect x="70" y="302" width="180" height="5" rx="2.5" fill="url(#acc)"><animate attributeName="width" values="80;260;80" dur="5s" repeatCount="indefinite"/></rect>
+</svg>
