@@ -1,77 +1,108 @@
 <div align="center">
 
-# Md. Shohanuzzaman
+<img src="assets/hero-banner.svg" alt="Shohanuzzaman — Web Developer and Video Editor" width="100%"/>
 
-### Reels that stop the scroll. Websites that bring orders.
+### Websites that sell. Software that runs your shop. Videos people actually watch.
 
-**Web Developer & Video Editor · Mirpur, Dhaka, Bangladesh**
+**[🌐 View Portfolio](https://shohanuzzaman-omi.github.io/portfolio/)** ·
+**[🛒 Super Shop POS — Live Demo](https://shohanuzzaman-omi.github.io/supershop-pos/)** ·
+**[💬 WhatsApp](https://wa.me/8801323579979)** ·
+**[▶️ YouTube](https://www.youtube.com/@SHOHANUZZAMAN-YT)**
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_my_work-0a66c2?style=for-the-badge)](https://shohanuzzaman-omi.github.io/portfolio/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-01323579979-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801323579979?text=Hi%20Shohanuzzaman%2C%20here%20is%20my%20product.%20Please%20make%20my%20free%20sample.)
+📍 Mirpur, Dhaka, Bangladesh &nbsp;|&nbsp; Founder, **Zotech Solutions BD**
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%"/>
 
-## 👋 About me
+## 👋 Who am I?
 
-I help small businesses sell online with **fast websites and short product ads**. Customers order straight to your WhatsApp — no complicated dashboard and no monthly software bill. Every order can also be saved automatically in a Google Sheet.
+I'm **Md Shohanuzzaman** (Shohanuzzaman Omi), a web developer and video editor from Dhaka.
+I help businesses get customers online — with a fast website, an easy shop-management
+system, and short ad videos made for Facebook and YouTube.
 
-> **Sample first:** your first sample is made with your own product. You only pay if you love it.
+Everything below is **live**. Click any demo and try it yourself — no sign-up needed.
 
-## 💼 Services
-
-| Service | What you get |
-| --- | --- |
-| 🛒 **COD landing page / website** | Product page with cart, delivery charge and total shown upfront, cash-on-delivery checkout, and orders sent to WhatsApp + Google Sheet |
-| 🎬 **Facebook Reel ad** | 25–35 second product ad with a strong first-second hook, captions, price and a clear order call-to-action |
-| 📣 **Facebook Page setup** | Complete page for a new business: cover, bio, action button and first posts |
-| 🖼️ **Thumbnail & cover design** | Click-ready thumbnails and covers for videos and pages |
-
-## 🌐 Portfolio & live samples
-
-**👉 [shohanuzzaman-omi.github.io/portfolio](https://shohanuzzaman-omi.github.io/portfolio/)**
-
-Open a sample and try the full order flow yourself — add to cart, check out, and send the order to WhatsApp:
-
-- 🍯 [Honey shop](https://shohanuzzaman-omi.github.io/portfolio/honey.html) — cart, checkout, COD total, WhatsApp order, search, filters and reviews
-- 🌿 [Zaman Agro organic food](https://shohanuzzaman-omi.github.io/portfolio/zaman-agro.html) — 6 products, weight variants, cart, COD total, WhatsApp order
-- 👕 Clothing shop — category filter, size selector and size chart
-- 📱 Gadget shop — product cards, warranty note, COD order to WhatsApp
-- 🍽️ Restaurant menu — combos, COD / bKash, WhatsApp ordering
-- 🧴 Skincare shop · 🎓 Coaching centre · 🏠 Property listings
-- 🤝 NGO corporate sites (English & বাংলা) · 💻 SaaS dashboard
-
-🎥 **Ad video samples:** 8 Reel ads (organic food, gadget, clothing, finance, skincare, restaurant, honey and coaching) — watch them on my [portfolio](https://shohanuzzaman-omi.github.io/portfolio/).
-
-### Selected repositories
-
-- [portfolio](https://github.com/Shohanuzzaman-Omi/portfolio) — portfolio website and client sample pages
-- [hotel_staff_portal_v2](https://github.com/Shohanuzzaman-Omi/hotel_staff_portal_v2) — hotel staff portal
-- [Gym-Website-V1](https://github.com/Shohanuzzaman-Omi/Gym-Website-V1) — gym website
-- [hotel-restaurant](https://github.com/Shohanuzzaman-Omi/hotel-restaurant) — hotel & restaurant website
-
-## 🛠️ Skills
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
-![Video Editing](https://img.shields.io/badge/Reel_Ad_Editing-FF0050?style=flat-square)
-
-- **Web:** HTML · CSS · JavaScript · Bootstrap · responsive design · GitHub Pages
-- **Commerce flow:** COD checkout · WhatsApp ordering · Google Sheet order records
-- **Video & design:** Facebook Reel ads · captions & hooks · thumbnails · covers · page setup
-
-## 📬 Contact
-
-- 💬 **WhatsApp:** [+880 1323-579979](https://wa.me/8801323579979?text=Hi%20Shohanuzzaman%2C%20here%20is%20my%20product.%20Please%20make%20my%20free%20sample.) — send your product photo and see it selling within 24 hours
-- 🌐 **Portfolio:** [shohanuzzaman-omi.github.io/portfolio](https://shohanuzzaman-omi.github.io/portfolio/)
-- 📍 **Location:** Mirpur, Dhaka, Bangladesh · working with clients in Bangladesh and internationally
+## 🛠️ What I can build for you
 
 <div align="center">
 
-**Available for new projects — let's build something that sells.**
+<img src="assets/service-website.svg" width="32%" alt="Websites and Landing Pages"/>
+<img src="assets/service-pos.svg" width="32%" alt="Shop POS Software"/>
+<img src="assets/service-reel.svg" width="32%" alt="Reel Ads and Video Editing"/>
+
+</div>
+
+| Service | What you get | See it live |
+|---|---|---|
+| **Business Website** | Mobile-friendly site for shops, restaurants, coaching, NGOs, real estate & corporate brands | [16 sample websites](https://shohanuzzaman-omi.github.io/portfolio/samples.html) |
+| **E-commerce / Order Page** | Product pages with cash-on-delivery ordering, bKash/Nagad friendly | [Portfolio](https://shohanuzzaman-omi.github.io/portfolio/) |
+| **Super Shop POS** | Sales, stock, customer due, reports, camera barcode scan — works on phone + computer, Bangla + English | [Live demo](https://shohanuzzaman-omi.github.io/supershop-pos/) |
+| **Restaurant POS** | Table orders, kitchen view, billing and daily reports | [Live demo](https://shohanuzzaman-omi.github.io/restaurant-pos/) |
+| **Reel Ads** | 15–25 second product ads for Facebook/YouTube, made to stop the scroll | [Watch samples](https://shohanuzzaman-omi.github.io/portfolio/reel-ads.html) |
+
+<img src="assets/divider.svg" width="100%"/>
+
+## ⭐ Featured work
+
+### 🛒 Super Shop POS — shop management, made simple
+A complete point-of-sale system for grocery and retail shops: billing, inventory,
+customer due (credit) tracking, supplier records, sales reports, an AI assistant
+for shop questions, camera barcode scanning, and an installable app feel on mobile.
+Each shop gets its own private data, with Owner / Manager / Cashier roles.
+**[Try the live demo →](https://shohanuzzaman-omi.github.io/supershop-pos/)**
+
+### 🍽️ Restaurant POS
+Table management, order taking, kitchen screen, billing and daily/monthly reports —
+built as a separate product for restaurants.
+**[Try the live demo →](https://shohanuzzaman-omi.github.io/restaurant-pos/)**
+
+### 🌐 Portfolio — 16 sample websites + Reel ads
+Buying house, corporate, e-commerce, restaurant, coaching, NGO, skincare, gadget,
+clothing, honey, real estate and more — every sample opens live, on phone and desktop.
+**[Open portfolio →](https://shohanuzzaman-omi.github.io/portfolio/)**
+
+### 👔 Buying House Website
+A corporate sourcing-company site with product categories, MOQ and lead-time tables,
+compliance badges (BSCI, SEDEX, RSC) and an enquiry flow.
+**[View live →](https://shohanuzzaman-omi.github.io/buying-house-website/)**
+
+<img src="assets/divider.svg" width="100%"/>
+
+## 🧰 Tech I work with
+
+<div align="center">
+<img src="assets/skills.svg" alt="HTML5, CSS3, JavaScript, WordPress, WooCommerce, PHP, MySQL, Google Sheets, bKash/Nagad, Video Editing"/>
+</div>
+
+- **Frontend:** HTML, CSS, JavaScript — responsive first, checked on real phone widths
+- **Backend & data:** PHP, MySQL, Google Sheets / Apps Script for lightweight shop systems
+- **Commerce:** WordPress, WooCommerce, bKash, Nagad, SSLCommerz payment flows
+- **Content:** Video editing for YouTube long-form, Shorts and Facebook Reels
+
+## 🎬 Content creator
+
+I also run **SHOHANUZZAMAN** — Bengali videos about studying, working and doing
+business abroad, made for Bangladeshi students and job seekers.
+
+- ▶️ **YouTube:** [@SHOHANUZZAMAN-YT](https://www.youtube.com/@SHOHANUZZAMAN-YT)
+- 📘 **Facebook:** [Shohanuzzaman](https://www.facebook.com/ShohanuzzamanYT)
+- 📸 **Instagram:** [@shohanuzzaman2026](https://www.instagram.com/shohanuzzaman2026)
+
+<img src="assets/divider.svg" width="100%"/>
+
+## 📩 Let's build yours
+
+Tell me what your business needs — a website, a POS for your shop, or an ad video —
+and I'll show you a live demo first, then we talk price.
+
+<div align="center">
+
+**[💬 Message on WhatsApp](https://wa.me/8801323579979)** ·
+**[🌐 Portfolio](https://shohanuzzaman-omi.github.io/portfolio/)** ·
+**[💼 LinkedIn](https://www.linkedin.com/in/imshohanuzzaman/)** ·
+**[📸 Instagram](https://www.instagram.com/shohanuzzaman2026)**
+
+<sub>Zotech Solutions BD · Mirpur, Dhaka · Building websites, editing stories — quietly turning ideas into screens.</sub>
 
 </div>
